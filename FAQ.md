@@ -26,8 +26,10 @@ The data is sourced from Alpha Vantage, which does not include the current day's
 ### Which exchanges are included?
 
 The following countries and their exchanges are included.
+
 USA is default. For other exchanges, add `.EXCHANGE_CODE` to the symbol.
-For example: `!chart TSCO.LON`
+
+Example: `!chart TSCO.LON`
 
 * USA
 * London Stock Exchange: LON
