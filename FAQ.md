@@ -1,5 +1,3 @@
-# FAQ
-
 ### What is this?
 
 A discord bot that generates a stock chart image.
