@@ -21,7 +21,7 @@ You can also use the date modifier together with the timeframe modifier. For exa
 
 ### Why is the current day's data not shown?
 
-The data is sourced from Alpha Vantage, which does not include the current day's data. Currently, you would need to wait until after midnight ET to get the most up to date data.
+The data is sourced from Alpha Vantage, which does not include the current day's data. Starting from 30 minutes after (USA) markets close, the bot will try to fetch the current day's data. _Note that it may take be until midnight ET for some data to update._
 
 ### Which exchanges are included?
 
