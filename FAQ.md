@@ -49,4 +49,4 @@ Example: `!chart TSCO.LON`
 
 ### What does it look like?
 
-<img src="https://media.discordapp.net/attachments/871548635815489637/874320321216389151/file.jpg" width=700 />
+<img src="https://media.discordapp.net/attachments/871548635815489637/874326858823512114/file.jpg" width=700 />
