@@ -6,7 +6,7 @@ A discord bot that generates a stock chart image.
 
 You type `!chart AAPL` and the bot responds with an image. Replace AAPL with the symbol of the stock you want to look up.
 
-### What timeframes are supposed?
+### What timeframes are supported?
 
 By default, the daily timeframe is used. Currently, weekly and monthly are supported.
 
