@@ -8,10 +8,11 @@ You type `!chart AAPL` and the bot responds with an image. Replace AAPL with the
 
 ### What timeframes are supported?
 
-By default, the daily timeframe is used. Currently, weekly and monthly are supported.
+By default, the daily timeframe is used. Currently, weekly, monthly, hourly are also supported.
 
 - `!chart AAPL -w` or `!chart AAPL --weekly` for weekly
 - `!chart AAPL -m` or `!chart AAPL --monthly ` for monthly charts
+- `!chart AAPL -h` or `!chart AAPL --hourly ` for hourly charts
 
 ### Can I specify an earlier date?
 
